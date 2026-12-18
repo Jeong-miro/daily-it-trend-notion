@@ -1,0 +1,12 @@
+[project]
+name = "daily-it-trend-notion"
+version = "0.1.0"
+description = "Collect daily IT trend news, summarize it with an LLM, and save articles to Notion"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "feedparser>=6.0.11",
+    "notion-client>=2.3.0",
+    "openai>=1.60.0",
+    "python-dotenv>=1.0.1",
+]
